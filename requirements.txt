@@ -1,0 +1,3 @@
+# Python 3.12
+lxml==6.2.1
+pytest==9.2.0

@@ -1,0 +1,57 @@
+# Chinese Merry Tales in three versions
+
+A small digital edition of selected tales from Y. T. Woo, *Chinese Merry Tales*
+(Shanghai, 1909), each shown in three versions: classical Chinese, Peking
+colloquial Chinese (G. Vitale, 1908) and Woo's English.
+
+Final project for *Text as Data* (MA Digital Text Analysis, University of
+Antwerp, 2026–2027).
+
+> Status: work in progress. Sections marked TODO are not written yet.
+
+## 1. What this is and who made it
+
+TODO: one paragraph on the edition and its argument. Editor: Yuehong Zhang.
+
+- Edition (website): TODO link
+- Reflection (PDF): TODO link
+
+## 2. What is in this repository
+
+| Path | Contents |
+|---|---|
+| `data/CMT/` | Page images (JPEG working copies) and, later, the TEI file |
+| `data/README.md` | Where the data comes from and how it is named |
+| `scripts/` | Python scripts; `fetch_pages.py` downloads the page images |
+| `index.md`, `_config.yml`, `Gemfile` | The website (Jekyll, Just the Docs theme) |
+| `requirements.txt`, `environment.yml` | The Python environment |
+| `AI_LOG.md` | Running log of AI use |
+| `LICENSE`, `LICENSE-DATA.md` | Licences |
+
+## 3. How to run it
+
+```bash
+conda env create -f environment.yml
+```
+
+```bash
+conda activate merry-tales
+```
+
+```bash
+python scripts/fetch_pages.py
+```
+
+TODO: add the build and test commands once they exist.
+
+## 4. Where the data comes from
+
+See `data/README.md`.
+
+## 5. Licence
+
+Code: MIT (`LICENSE`). Texts and data: CC BY 4.0 (`LICENSE-DATA.md`).
+
+## 6. How to cite
+
+TODO: add the Zenodo DOI and `CITATION.cff`.
