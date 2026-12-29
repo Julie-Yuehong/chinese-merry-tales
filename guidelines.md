@@ -60,9 +60,10 @@ The same codes are used for both stages. I only mark differences that bear on th
 
 ## 4. Transcription
 
-I keep the original spelling, punctuation and printing errors. If an error affects the understanding of a joke, I explain it in an editorial note. Handwritten notes and pencil marks made by earlier readers are excluded.
+I keep the printing errors. If an error affects the understanding of a joke, I explain it in an editorial note. Handwritten notes and pencil marks made by earlier readers are excluded.
 
-I keep the traditional Chinese characters as printed in the books. Where a character is difficult to read, I mark it with `<unclear>` in the TEI.
+I keep the original wording, character forms and line breaks. Vitale’s Mandarin text (1908) and the two Qing editions (1739 and 1761) are printed vertically, from right to left. In my transcription, each vertical line is represented by a separate horizontal line. I do not add modern punctuation. Small marks beside the characters in both Qing editions are omitted from the transcription but remain visible in the scans. Where a character is difficult to read, I mark it with `<unclear>` in the TEI.
+
 
 ## 5. Three kinds of explanation
 
