@@ -10,6 +10,6 @@ nav_order: 1
 
 [Read the tales in three versions]({% link edition/index.html %})
 
-A comparison of selected tales from Y. T. Woo's *Chinese Merry Tales* (1909) with Vitale's Mandarin versions and earlier literary Chinese parallels suggests that humour is variously preserved, weakened, or lost in both the Mandarin and English versions. Vitale's Mandarin versions tend to make explicit what the literary Chinese texts leave implicit or to soften their more pointed expressions, whereas Woo's translations may lose wordplay through lexical substitution or preserve it through parenthetical glosses and the inclusion of Chinese characters.
+A comparison of selected tales from Woo’s *Chinese Merry Tales* (1909) with Vitale’s Mandarin versions and earlier literary Chinese parallels suggests that changes in wording and omitted pronunciation notes can already weaken humour in the Mandarin versions. In English, wordplay and dialect-based humour are particularly vulnerable. Explaining a joke in a gloss does not always preserve its humour, whereas printing the Chinese characters can let readers work out the joke for themselves.
 
 

@@ -52,7 +52,6 @@ A segment may correspond to more than one passage. Not every segment needs a Lev
 | SUB | Lexical substitution | A word or phrase is replaced by another with a different meaning or association. |
 | OMI | Omission | A word, phrase or passage present in one version is missing from the other. |
 | EXP | Explicitation | Something that readers originally had to work out for themselves is made explicit in the text. |
-| NAR | Narrative alteration | The characters, timing or sequence of events in the story changes. |
 | FOR | Formal alteration | The form of the text changes, such as its rhyme, repetition or sentence structure. |
 | ADD | Addition | A new heading, gloss or note is added. |
 | RET | Retention | A word, phrase or Chinese character that plays a key role in the joke appears in both texts being compared. |

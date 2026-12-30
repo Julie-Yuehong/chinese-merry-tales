@@ -61,9 +61,6 @@
                     <category xml:id="EXP">
                         <catDesc>Explicitation</catDesc>
                     </category>
-                    <category xml:id="NAR">
-                        <catDesc>Narrative alteration</catDesc>
-                    </category>
                     <category xml:id="FOR">
                         <catDesc>Formal alteration</catDesc>
                     </category>
