@@ -6,7 +6,7 @@
 <TEI xmlns="http://www.tei-c.org/ns/1.0">
 
     <teiHeader>
-     </fileDesc>
+     <fileDesc>
         <titleStmt>
             <title>Chinese Merry Tales in three versions</title>
         </titleStmt>
@@ -73,7 +73,7 @@
         </div>
             <div type="version" xml:id="t04-cmn" xml:lang="cmn-Hant" source="#Vitale1908" ana="#preserved">
           <head>第四書低</head>
-          <p>有個書生。在和尚廟裏讀書。頭一天早起出去遊玩去了。<lb/>午後進房。就叫書童兒拿書來。書童就拿了一本文選來。<lb/>書生說<seg xml:id="t04-cmn-1" corresp="#t04-lzh-1" ana="#RET">低</seg>。童兒又拿了一本漢書來。他仍舊嚷<seg xml:id="t04-cmn-2" corresp="#t04-lzh-2" ana="#RET">低</seg>。又拿了<lb/>一本史記來。他還說是<seg xml:id="t04-cmn-3" corresp="#t04-lzh-3" ana="#RET">低</seg>。因爲他的屋子和和尚緊連。和<lb/>尚聽他說這個話。就很詫異。過來就問這位書生。說。這三<lb/>樣兒書。要是念熟了一本。可以稱個飽學。閣下怎麼還說<lb/>是<seg xml:id="t04-cmn-4" corresp="#t04-lzh-4" ana="#EXP">低。這是甚麼緣故呢。書生說。我原要睡覺。<seg xml:id="t04-cmn-5" corresp="#t04-lzh-4" ana="#EXP">爲的是拿書<lb/>落起來。高高兒的。好當個枕頭</seg>。</p>
+          <p>有個書生。在和尚廟裏讀書。頭一天早起出去遊玩去了。<lb/>午後進房。就叫書童兒拿書來。書童就拿了一本文選來。<lb/>書生說<seg xml:id="t04-cmn-1" corresp="#t04-lzh-1" ana="#RET">低</seg>。童兒又拿了一本漢書來。他仍舊嚷<seg xml:id="t04-cmn-2" corresp="#t04-lzh-2" ana="#RET">低</seg>。又拿了<lb/>一本史記來。他還說是<seg xml:id="t04-cmn-3" corresp="#t04-lzh-3" ana="#RET">低</seg>。因爲他的屋子和和尚緊連。和<lb/>尚聽他說這個話。就很詫異。過來就問這位書生。說。這三<lb/>樣兒書。要是念熟了一本。可以稱個飽學。閣下怎麼還說<lb/>是<seg xml:id="t04-cmn-4" corresp="#t04-lzh-4" ana="#EXP">低</seg>。這是甚麼緣故呢。書生說。我原要睡覺。<seg xml:id="t04-cmn-5" corresp="#t04-lzh-4" ana="#EXP">爲的是拿書<lb/>落起來。高高兒的。好當個枕頭</seg>。</p>
           <note type="editorial" xml:lang="en" target="#t04-cmn">At first, 低 seems to mean that the books are too simple. Only at the end do we realise that they are too low to serve as a pillow.</note>                
             </div>
             <div type="version" xml:id="t04-en" xml:lang="en" source="#Woo1909" ana="#weakened">
@@ -106,7 +106,7 @@
           <head>看上了你</head>
           <p>一庸醫娶妻生男女二人一日醫死了人的兒子遂<lb/>以子賠之又醫死了人的女兒、復以女賠之只剩一<lb/>妻在家、淒凉不堪忽有人敲門請<seg xml:id="t70-lzh-1">看病</seg>、醫問<seg xml:id="t70-lzh-2">看何人</seg><lb/>答曰敝房醫對妻哭曰不好了又有人<seg xml:id="t70-lzh-3">看上你了</seg>、<lb/><note type="original">　庸醫不明脈藥病源便大膽掛牌行道醫死了人<lb/>　的兒女妻房、必然要將自己的兒女妻房還人、天<lb/>　理果報、一毫也不差錯此等做孽事切不可做、</note></p>
         </div>
-            <div type="version" xml:id="t70-cmn" xml:lang="cmn-Hant" source="#Vitale1908" ana="#weakend">
+            <div type="version" xml:id="t70-cmn" xml:lang="cmn-Hant" source="#Vitale1908" ana="#weakened">
           <head>第七十看上你了</head>
           <p>有一個糊塗大夫。成家之後。生了一個姑娘。一個小子。這<lb/>天把人家兒子給治死了。人家不依他。就把他的兒子。賠<lb/>還人家了。可巧他治又死了別人的一個女孩兒。他就又<lb/>把自己的姑娘。也賠了人家了。家裏頭就剩了他一個媳<lb/>婦了。兩口子凄凄凉凉。正在那難過的時候兒。忽然又有<lb/>人拍門請大夫。他就本人兒出去問那個人。說<seg xml:id="t70-cmn-1" corresp="#t70-lzh-1 #t70-lzh-2" ana="#SUB">給誰瞧病</seg><lb/>啊。那個人說。就是賤内。大夫進了屋子。哭着和他媳婦兒<lb/>說。可不好了。准是有人又<seg xml:id="t70-cmn-2" corresp="#t70-lzh-3" ana="#RET">看上你了</seg>。</p>
           <note type="editorial" xml:lang="en" target="#t70-cmn">看病 and 看何人 echo 看上你了. The verb 瞧 has the same meaning as 看, but here breaks this echo.</note>

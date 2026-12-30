@@ -22,7 +22,10 @@ TODO: one paragraph on the edition and its argument. Editor: Yuehong Zhang.
 |---|---|
 | `data/CMT/` | Page images (JPEG working copies) and, later, the TEI file |
 | `data/README.md` | Where the data comes from and how it is named |
-| `scripts/` | Python scripts; `fetch_pages.py` downloads the page images |
+| `data/tei/chinese_merry_tales.xml` | The TEI file of the edition |
+| `scripts/` | Python scripts; `fetch_pages.py` downloads the page images, `fetch_ocr.py` the OCR text, `build_edition.py` builds the reading pages |
+| `assets/` | Stylesheet and JavaScript of the reading pages |
+| `edition/` | The reading pages, written by `scripts/build_edition.py`; never edited by hand |
 | `index.md`, `_config.yml`, `Gemfile` | The website (Jekyll, Just the Docs theme) |
 | `requirements.txt`, `environment.yml` | The Python environment |
 | `AI_LOG.md` | Running log of AI use |

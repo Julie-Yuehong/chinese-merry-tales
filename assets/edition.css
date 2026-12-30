@@ -1,0 +1,132 @@
+/* The look of the pages in edition/. Copied there by scripts/build_edition.py. */
+
+:root {
+  --ink: #1f2328;
+  --soft: #5b636d;
+  --line: #d8dde3;
+  --paper: #ffffff;
+  --wash: #f6f7f9;
+  --link: #7253ed;
+  --mark: #fff3bf;
+  --preserved: #d9efdc;
+  --weakened: #fdebc2;
+  --lost: #f8d4d4;
+  --na: #e6e8eb;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  color: var(--ink);
+  background: var(--paper);
+  font: 1rem/1.6 system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+a { color: var(--link); }
+
+.menu {
+  padding: 0.6rem 1.5rem;
+  border-bottom: 1px solid var(--line);
+  font-size: 0.9rem;
+}
+.menu a { margin-right: 1.2rem; text-decoration: none; }
+
+main { max-width: 84rem; margin: 0 auto; padding: 1rem 1.5rem 4rem; }
+
+h1 { font-size: 1.6rem; margin: 1rem 0 0.5rem; text-wrap: balance; }
+
+.legend { color: var(--soft); font-size: 0.85rem; max-width: 70rem; }
+
+/* Three versions side by side; one below the other on a narrow screen. */
+.versions {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1.25fr;
+  gap: 1.25rem;
+  align-items: start;
+}
+@media (max-width: 900px) {
+  .versions { grid-template-columns: 1fr; }
+}
+
+.version {
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 1rem 1.1rem;
+  min-width: 0;
+}
+.version h2 {
+  margin: 0;
+  font-size: 0.8rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--soft);
+}
+.version h3 { font-size: 1.1rem; margin: 1rem 0 0.4rem; font-weight: 600; }
+.source { margin: 0.2rem 0 0.7rem; font-size: 0.8rem; color: var(--soft); }
+
+/* The text itself: a serif face, larger for Chinese. */
+.tei-p { margin: 0 0 0.8rem; font-family: Georgia, "Times New Roman", serif; }
+.version:lang(lzh) .tei-p, .version:lang(cmn) .tei-p,
+.version:lang(lzh) h3, .version:lang(cmn) h3 {
+  font-family: "Songti TC", "Noto Serif CJK TC", "PMingLiU", serif;
+  font-size: 1.15rem;
+  line-height: 1.9;
+}
+
+/* Level 1: what happened to the humour. */
+.level1 {
+  margin: 0;
+  padding: 0.35rem 0.6rem;
+  border-radius: 4px;
+  font-size: 0.85rem;
+  background: var(--na);
+}
+.level1 span { color: var(--soft); }
+.level1.preserved { background: var(--preserved); }
+.level1.weakened { background: var(--weakened); }
+.level1.lost { background: var(--lost); }
+.level1.baseline { background: var(--wash); color: var(--soft); }
+
+/* Level 2: a marked passage and its code. */
+.passage {
+  border-bottom: 2px solid #9aa3ad;
+  cursor: default;
+  transition: background 0.1s;
+}
+.passage.lit { background: var(--mark); }
+.code {
+  margin-left: 0.15em;
+  font: 600 0.62rem/1 system-ui, sans-serif;
+  letter-spacing: 0.04em;
+  color: #4b5560;
+  vertical-align: super;
+}
+.legend .code { vertical-align: baseline; font-size: 0.75rem; margin: 0; }
+
+/* A note printed in the original book. */
+.original-note { color: #6a4a1c; }
+.tei-p .original-note { font-size: 0.92em; }
+
+/* The editor's own note. */
+.editorial {
+  margin: 1rem 0 0;
+  padding: 0.6rem 0.8rem;
+  border-left: 3px solid var(--link);
+  background: var(--wash);
+  font-size: 0.9rem;
+}
+.facsimile { font-size: 0.85rem; margin: 0.6rem 0 0; }
+
+/* The index: one row per tale. */
+.matrix { border-collapse: collapse; margin-top: 1rem; }
+.matrix th, .matrix td {
+  border: 1px solid var(--line);
+  padding: 0.45rem 0.7rem;
+  text-align: left;
+  vertical-align: top;
+  font-size: 0.92rem;
+}
+.matrix th { background: var(--wash); font-weight: 600; }
+.matrix small { font-weight: 400; color: var(--soft); }
+.matrix td.level1 { border-radius: 0; }
