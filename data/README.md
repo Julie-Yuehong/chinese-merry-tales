@@ -80,6 +80,16 @@ Working files for the English text, one per edited tale. Each one starts as
 a copy of the OCR lines that belong to the tale and is then corrected by hand
 against the page image.
 
+## OCR error rates (`ocr_error_rates.csv`, `transcription/ocr_lines.csv`)
+
+`python scripts/error_rates.py` compares the Internet Archive's OCR with the
+corrected English transcription of each tale and writes
+`ocr_error_rates.csv`: character and word error rate, strict and relaxed, for
+each tale and for all seven together (total distance divided by total
+length). `transcription/ocr_lines.csv` says which lines of which OCR file
+belong to each tale. The docstring of the script explains how the figures are
+made.
+
 ## Still to be added
 
 TODO: the TEI file, the sources of the Chinese texts and the numbering of the

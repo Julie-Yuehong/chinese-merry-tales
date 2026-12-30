@@ -8,6 +8,30 @@ Rule followed throughout: the argument, the transcriptions, the TEI encoding
 and the editorial notes are my own work. AI was used for reading and
 searching, for scripts and site code, and for drafts that I then checked.
 
+## What I did myself
+
+This log lists AI use only, so it does not show most of the work. What I did
+by hand, without AI:
+
+- **Transcription.** 21 texts: the English, Mandarin and literary Chinese
+  versions of seven tales. I corrected the English against the page images,
+  typed the Mandarin from my scan of Vitale (1908), and typed the literary
+  Chinese from page images of Qing woodblock editions, which have no modern
+  punctuation.
+- **Sources.** I located each literary Chinese parallel in a scanned Qing
+  edition (volume, folio, page of the file) and chose which parallel to use
+  where two exist.
+- **TEI.** The whole file `data/tei/chinese_merry_tales.xml` (about 590
+  lines): header, two taxonomies, structure, every `<seg>`, every
+  correspondence between the versions, both levels of annotation.
+- **Judgements and notes.** The Level 1 judgement for each tale and stage,
+  the Level 2 code of each passage, and all editorial notes.
+- **Argument and guidelines.** The research question, the argument, the
+  choice of tales, the two-level scheme and `guidelines.md`.
+- **Checking.** Everything in the last column of the table below.
+
+## AI use
+
 | Date | Tool | Used for | How I checked it / status |
 |---|---|---|---|
 | 2026-12-28 | Claude (Claude Code desktop app) | Explaining the project brief and summarising the course materials into a project plan | I checked the project plan against the assignment brief and relevant lecture materials. The main requirements are covered, although some copyright information still needs verification. |
@@ -23,6 +47,6 @@ searching, for scripts and site code, and for drafts that I then checked.
 | 2026-12-29 | Claude | Compiling `data/overview.csv` (101 tales: page, titles, parallels) and the skeleton of `guidelines.md` | AI compared the titles of tales IV, XVIII and LXVIII with the page images. I checked 10 rows (the seven edited tales and tales XXV, LII and XCV) and set `checked_by_editor` to `yes` for them; the other 91 rows are unchecked |
 | 2026-12-29 | Claude | Searching for a scanned edition of《笑得好》二集 to check tale LXVIII | The AI found two leads on Wikimedia Commons without opening them. I found the tale myself in the 1739《傳家寶四集》from Tianjin Library (vol. 14, PDF pp. 45–46) and wrote the source description; the AI then opened the two pages to confirm the location and commented on my `<sourceDesc>` |
 | 2026-12-29 | Claude | Reviewing my Day 1 files: repairing the Markdown of `guidelines.md` (table rows, code formatting, "Two judgements"), rewording one sentence of the marking rule, filling in the names of the two collections, correcting the description of how `overview.csv` was made | Formatting repairs only, apart from one reworded sentence, which I read and accepted |
-| 2026-12-29 | Claude | Writing `scripts/fetch_ocr.py`, saving the Internet Archive OCR of the eight pages to `data/CMT/ocr/`, and cutting the OCR lines of tales IV, LXVIII and LXX into working files in `data/transcription/` | Script run; AI compared three OCR files with what it had read on the page images. The working files are uncorrected OCR; I correct them by hand against the page images |
+| 2026-12-29, 12-30 | Claude | Writing `scripts/fetch_ocr.py`, saving the Internet Archive OCR of the eight pages to `data/CMT/ocr/`, and cutting the OCR lines of the seven tales into working files in `data/transcription/` | Script run; AI compared three OCR files with what it had read on the page images. The working files are uncorrected OCR; I correct them by hand against the page images |
 | 2026-12-30 | Claude | Writing `scripts/build_edition.py`, `assets/edition.css` and `assets/edition.js`, which turn my TEI into the three-column pages in `edition/`. To make the TEI parse, the AI corrected three tag errors in it: `</fileDesc>` for `<fileDesc>`, a missing `</seg>` after 低 in `t04-cmn-4`, and `#weakend` for `#weakened` | Pages built and looked at in a browser by the AI. I checked the three corrections in the TEI, rebuilt the pages myself and looked at them |
-| 2026-12-30 | Claude | Cutting the OCR lines of tales III, XVIII, L and LV into working files in `data/transcription/` and creating the empty files for the Chinese texts | Mechanical copy of the saved OCR; I correct the English by hand against the page images |
+| 2026-12-30 | Claude | Writing `scripts/error_rates.py` (CER and WER of the Internet Archive OCR against my corrected English, strict and relaxed, with a list of confusions) and `data/transcription/ocr_lines.csv` | The AI tested the distance function on known examples and ran the script. I ran the script and read the list of confusions. Most of them are quotation marks (the book prints curly quotes, the OCR gives straight ones) and spaces before punctuation; I checked the quotation marks against a page image and my transcription follows the book. Real misreadings of letters are few (e.g. Books → Booh, Dynasty → Dynasby), and the OCR cannot read the Chinese characters |
