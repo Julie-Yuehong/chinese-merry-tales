@@ -41,6 +41,12 @@ The rules of judgement:
 
 ## 3. Level 2: Textual changes and retention (passage level)
 
+### Selecting and linking passages
+
+I use `<seg>` to mark words, phrases or sentences that contribute to the central joke, including its set-up and punchline. I give each segment a unique `xml:id` and use `corresp` to link it to the corresponding passage in the earlier version, where one exists.
+
+A segment may correspond to more than one passage. Not every segment needs a Level 2 code.
+
 | Code | Type | Definition |
 |---|---|---|
 | SUB | Lexical substitution | A word or phrase is replaced by another with a different meaning or association. |
@@ -51,7 +57,7 @@ The rules of judgement:
 | ADD | Addition | A new heading, gloss or note is added. |
 | RET | Retention | A word, phrase or Chinese character that plays a key role in the joke appears in both texts being compared. |
 
-The same codes are used for both stages. I only mark differences that bear on the central joke. I mark RET only when the wording itself helps preserve the humour; I do not mark every word or character shared by the two texts.
+The same codes are used for both stages. I mark changes in the later version. Where more than one change occurs in the same passage, I use more than one code. I only mark differences that bear on the central joke. I mark RET only when the wording itself helps preserve the humour; I do not mark every word or character shared by the two texts.
 
 **Rules for borderline cases**
 

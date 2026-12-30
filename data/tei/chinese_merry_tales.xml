@@ -74,14 +74,14 @@
             <div type="version" xml:id="t04-cmn" xml:lang="cmn-Hant" source="#Vitale1908" ana="#preserved">
           <head>第四書低</head>
           <p>有個書生。在和尚廟裏讀書。頭一天早起出去遊玩去了。<lb/>午後進房。就叫書童兒拿書來。書童就拿了一本文選來。<lb/>書生說<seg xml:id="t04-cmn-1" corresp="#t04-lzh-1" ana="#RET">低</seg>。童兒又拿了一本漢書來。他仍舊嚷<seg xml:id="t04-cmn-2" corresp="#t04-lzh-2" ana="#RET">低</seg>。又拿了<lb/>一本史記來。他還說是<seg xml:id="t04-cmn-3" corresp="#t04-lzh-3" ana="#RET">低</seg>。因爲他的屋子和和尚緊連。和<lb/>尚聽他說這個話。就很詫異。過來就問這位書生。說。這三<lb/>樣兒書。要是念熟了一本。可以稱個飽學。閣下怎麼還說<lb/>是<seg xml:id="t04-cmn-4" corresp="#t04-lzh-4" ana="#EXP">低</seg>。這是甚麼緣故呢。書生說。我原要睡覺。<seg xml:id="t04-cmn-5" corresp="#t04-lzh-4" ana="#EXP">爲的是拿書<lb/>落起來。高高兒的。好當個枕頭</seg>。</p>
-          <note type="editorial" xml:lang="en" target="#t04-cmn">At first, 低 seems to mean that the books are too simple. Only at the end do we realise that they are too low to serve as a pillow.</note>                
+          <note type="editorial" xml:lang="en">At first, 低 seems to mean that the books are too simple. Only at the end do we realise that they are too low to serve as a pillow.</note>                
             </div>
             <div type="version" xml:id="t04-en" xml:lang="en" source="#Woo1909" ana="#weakened">
           <pb n="3"/>
           <head>Chapter IV.—How Useful the Biggest Volumes May Be.<lb/><note type="original">(Simple Books 低 書.)</note></head>
           <p>THERE was a scholar who studied in a monastery. On<lb/>the first day after rising, he went out for a little recrea-<lb break="no"/>tion. After midday he returned to his quarters and immediate-<lb break="no"/>ly called his servant to bring his books to him. The servant<lb/>brought him a volume of literature of the Liang Dynasty.<lb/>The scholar said: “It is <seg xml:id="t04-en-1" corresp="#t04-cmn-1" ana="#SUB">too simple</seg> for me.” The servant<lb/>again brought a book of the Han Dynasty. The scholar<lb/>again said: “<seg xml:id="t04-en-2" corresp="#t04-cmn-2" ana="#SUB">Too simple</seg>.” Again a book of history was<lb/>brought. He again said: “<seg xml:id="t04-en-3" corresp="#t04-cmn-3" ana="#SUB">Too simple</seg>.”</p>
           <p rend="indent">As his room was next to that of a monk, the latter hear-<lb break="no"/>ing what he said, was surprised, and came over to question the<lb/>scholar saying: “These three books, if a person could commit<lb/>one of them to memory, he may consider himself learned.<lb/>Why do you say that it is <seg xml:id="t04-en-4" corresp="#t04-cmn-4" ana="#SUB">simple</seg>. What is your reason for<lb/>saying that?” He replied: “I wish to take a nap and<lb/>intended to <seg xml:id="t04-en-5" corresp="#t04-cmn-5">pile up the books to form a pillow</seg>.”</p>
-          <note type="editorial" xml:lang="en" target="#t04-en">“Too simple” loses the double meaning of 低, but the pillow still overturns the monk’s idea of the scholar.</note>
+          <note type="editorial">“Too simple” loses the double meaning of 低, but the pillow still overturns the monk’s idea of the scholar.</note>
             </div>
          </div>
          <div type="tale" n="LXVIII" xml:id="t68">
@@ -92,13 +92,13 @@
             <div type="version" xml:id="t68-cmn" xml:lang="cmn-Hant" source="#Vitale1908" ana="#preserved">
           <head>第六十八不打官司</head>
           <p>有一個安徽人。連年的打官司。實在是怨恨。到了年底三<lb/>十兒這天。父子爺兒三。計較計較。說明兒個初一就是新<lb/>年。每人要說句吉祥的話兒。保佑着來年行好運。不惹官<lb/>司好不好。大兒子說。就請父親先說。他父親就說了。<seg xml:id="t68-cmn-1" corresp="#t68-lzh-1" ana="#RET">今年<lb/>好</seg>。大兒子跟着也說了。<seg xml:id="t68-cmn-2" corresp="#t68-lzh-2" ana="#RET">晦氣少</seg>。二兒子也說了。<seg xml:id="t68-cmn-3" corresp="#t68-lzh-3" ana="#RET">不得打官<lb/>司</seg>。共是三句。十一個字。就寫了個紙條兒。貼在堂屋裏。爲<lb/>得是教人念誦。取個吉利兒。可巧清早女婿來拜年。瞧見<lb/>了這個條兒。就分作兩句。上五下六這麼一念說。<seg xml:id="t68-cmn-4" corresp="#t68-lzh-4" ana="#RET">今年好<lb/>晦氣。少不得打官司</seg>。</p>
-          <note type="editorial" xml:lang="en" target="#t68-cmn">Both versions put a pause after 氣. When 少 is read together with 不得, the meaning changes from hoping to avoid lawsuits to saying that lawsuits are inevitable.</note>
+          <note type="editorial" xml:lang="en">Both versions put a pause after 氣. When 少 is read together with 不得, the meaning changes from hoping to avoid lawsuits to saying that lawsuits are inevitable.</note>
         </div>
             <div type="version" xml:id="t68-en" xml:lang="en" source="#Woo1909" ana="#preserved">
           <pb n="36"/>
           <head>Chapter LXVIII.—Difference in Punctuations.<lb/><note type="original">(不 打 官 司.)</note></head>
           <p>ONCE there was an On-whai man who was always engaged<lb/>in law-suits, which he detested. At the end of the<lb/>year, on the 30th of the 12th Moon, the father and two sons<lb/>held a consultation together and said: “To-morrow is the first<lb/>day of the New Year; each one of us should repeat some lucky<lb/>sentence, hoping that the coming year will be accompanied<lb/>with good luck and we will not be engaged in law-suits; is<lb/>that not well?” The eldest son said: “Let father repeat the<lb/>first sentence.” The father said: “This is a good year”<lb/><note type="original" xml:id="t68-en-1" corresp="#t68-cmn-1" ana="#RET">(今 年 好)</note>. The son followed saying: “I hope there will be<lb/>fewer afflictions” <note type="original" xml:id="t68-en-2" corresp="#t68-cmn-2" ana="#RET">(晦 氣 少)</note>. The second son said: “Not to<lb/>engage in law-suits this year” <note type="original" xml:id="t68-en-3" corresp="#t68-cmn-3" ana="#RET">(不 得 打 官 司)</note>. These form<lb/>three sentences of eleven characters. They wrote them on<lb/>a strip of paper, which was pasted in their guest room, so that<lb/>people might repeat them to insure prosperity. Early in the<lb/>morning his son-in-law happened to come to make a New Year<lb/>call; he saw the strip of paper and divided the writing on<lb/>the wall into two sentences, the first containing five characters<lb/>and the second six characters, and read them thus: “There<lb/>will be more afflictions this year, and law-suits are inevitable”<lb/><note type="original" xml:id="t68-en-4" corresp="#t68-cmn-4" ana="#RET">(今 年 好 晦 氣, 少 不 得 打 官 司)</note>.</p>
-          <note type="editorial" xml:lang="en" target="#t68-en">Woo writes the eleven Chinese characters twice. Readers can see how the three wishes become two predictions with different punctuation.</note>
+          <note type="editorial">Woo writes the eleven Chinese characters twice. Readers can see how the three wishes become two predictions with different punctuation.</note>
         </div>
          </div>
          <div type="tale" n="LXX" xml:id="t70">  
@@ -109,13 +109,13 @@
             <div type="version" xml:id="t70-cmn" xml:lang="cmn-Hant" source="#Vitale1908" ana="#weakened">
           <head>第七十看上你了</head>
           <p>有一個糊塗大夫。成家之後。生了一個姑娘。一個小子。這<lb/>天把人家兒子給治死了。人家不依他。就把他的兒子。賠<lb/>還人家了。可巧他治又死了別人的一個女孩兒。他就又<lb/>把自己的姑娘。也賠了人家了。家裏頭就剩了他一個媳<lb/>婦了。兩口子凄凄凉凉。正在那難過的時候兒。忽然又有<lb/>人拍門請大夫。他就本人兒出去問那個人。說<seg xml:id="t70-cmn-1" corresp="#t70-lzh-1 #t70-lzh-2" ana="#SUB">給誰瞧病</seg><lb/>啊。那個人說。就是賤内。大夫進了屋子。哭着和他媳婦兒<lb/>說。可不好了。准是有人又<seg xml:id="t70-cmn-2" corresp="#t70-lzh-3" ana="#RET">看上你了</seg>。</p>
-          <note type="editorial" xml:lang="en" target="#t70-cmn">看病 and 看何人 echo 看上你了. The verb 瞧 has the same meaning as 看, but here breaks this echo.</note>
+          <note type="editorial" xml:lang="en">看病 and 看何人 echo 看上你了. The verb 瞧 has the same meaning as 看, but here breaks this echo.</note>
         </div>
             <div type="version" xml:id="t70-en" xml:lang="en" source="#Woo1909" ana="#preserved">
           <pb n="37"/>
           <head>Chapter LXX.—Bad Luck for a Doctor. <note type="original">(看 上 你 了.)</note></head>
           <p>ONCE there was an unskillful doctor. After his marriage, a<lb/>daughter was born to him. One day one of his<lb/>patients died under his care. The relatives of the deceased<lb/>would not stand this, so the doctor gave away his own son to<lb/>replace the dead one. Again he happened to kill some one<lb/>else’s daughter by his medicine; he gave away his own<lb/>daughter to the deceased’s family. He had only a wife left at<lb/>home. The couple were in grief. Just at they were in the<lb/>moment of deep sorrow, some one knocked at the door to call<lb/>the doctor, who went to the door himself and asked: “<seg xml:id="t70-en-1" corresp="#t70-cmn-1">Who is<lb/>it that requires medical treatment</seg>?” The man answered: “It<lb/>is my wife.” The doctor went into the house and said to his<lb/>wife: “Bad luck on us; surely there must be some one who<lb/><seg xml:id="t70-en-2" corresp="#t70-cmn-2" ana="#SUB">admires you</seg>.”</p>
-          <note type="editorial" xml:lang="en" target="#t70-en">The Mandarin version has already lost the repeated 看. “Admires you” keeps the remaining joke that the visitor wants the doctor’s wife as compensation.</note>
+          <note type="editorial">The Mandarin version has already lost the repeated 看. “Admires you” keeps the remaining joke that the visitor wants the doctor’s wife as compensation.</note>
         </div>
              
          </div>
