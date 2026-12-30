@@ -2,123 +2,586 @@
 <?xml-model href="https://vault.tei-c.org/P5/current/xml/tei/custom/schema/relaxng/tei_all.rng"
   schematypens="http://relaxng.org/ns/structure/1.0"
   type="application/xml"?>
-
 <TEI xmlns="http://www.tei-c.org/ns/1.0">
-
     <teiHeader>
-     <fileDesc>
-        <titleStmt>
-            <title>Chinese Merry Tales in three versions</title>
-        </titleStmt>
-        <publicationStmt>
-            <p xml:id="YZ">Edited by Yuehong Zhang.</p>
-            <p>Final project for Text as Data in Programme Digital Text Analysis, University of Antwerp, 2026–2027.</p>
-            <p>My transcriptions, TEI encoding and editorial notes are licensed under CC BY 4.0.</p>
-        </publicationStmt>
-        <sourceDesc>
-          <p xml:id="Woo1909">
-            Y. T. Woo, trans. <title>Chinese Merry Tales</title>.
-            Shanghai, American Presbyterian Mission Press, 1909.
-          </p>
-        
-          <p xml:id="Vitale1908">
-            Guido Vitale, ed. <title>A First Reading Book for Students
-            of Colloquial Chinese: Chinese Merry Tales</title>.
-            2nd ed. Peking, Pei-t’ang Press, 1908.
-          </p>
-        
-          <p xml:id="XLGJ">
-            遊戲主人纂輯，粲然居士參訂。
-            <title>新鐫笑林廣記</title>，寶仁堂重梓，1761。
-          </p>
-        
-          <p xml:id="XDH">
-            石成金。<title>笑得好</title>，
-            收於<title>傳家寶四集</title>，1739。
-          </p>
-        </sourceDesc>
-     </fileDesc>
-     <encodingDesc>
-       <editorialDecl>
-      <p>I follow Woo’s numbering and compare the three versions of each tale.</p>
-      <p>I retain the original wording, character forms, punctuation and line breaks, except for the small punctuation marks in the Qing editions.</p>
-      <p>I mark uncertain readings with &lt;unclear&gt;.</p>
-      <p>I judge the central joke of each tale and annotate the textual changes that affect it.</p>
-      </editorialDecl>
-       <classDecl>
-        <taxonomy xml:id="humour" n="Humour preservation">
-        <category xml:id="preserved"><catDesc>Preserved</catDesc></category>
-        <category xml:id="weakened"><catDesc>Weakened</catDesc></category>
-        <category xml:id="lost"><catDesc>Lost</catDesc></category>
-        <category xml:id="not-applicable"><catDesc>Not applicable</catDesc></category>
-        </taxonomy>
-        <taxonomy xml:id="textualChanges" n="Textual changes and retention">
-        <category xml:id="SUB"><catDesc>Lexical substitution</catDesc></category>
-        <category xml:id="OMI"><catDesc>Omission</catDesc></category>
-        <category xml:id="EXP"><catDesc>Explicitation</catDesc></category>
-        <category xml:id="NAR"><catDesc>Narrative alteration</catDesc></category>
-        <category xml:id="FOR"><catDesc>Formal alteration</catDesc></category>
-        <category xml:id="ADD"><catDesc>Addition</catDesc></category>
-        <category xml:id="RET"><catDesc>Retention</catDesc></category>
-        </taxonomy>  
-     </classDecl>
-     </encodingDesc>
+        <fileDesc>
+            <titleStmt>
+                <title>Chinese Merry Tales in three versions</title>
+            </titleStmt>
+            <publicationStmt>
+                <p xml:id="YZ">Edited by Yuehong Zhang.</p>
+                <p>Final project for Text as Data in Programme Digital Text Analysis, University of
+                    Antwerp, 2026–2027.</p>
+                <p>My transcriptions, TEI encoding and editorial notes are licensed under CC BY 4.0.</p>
+            </publicationStmt>
+            <sourceDesc>
+                <p xml:id="Woo1909"> Y. T. Woo, trans. <title>Chinese Merry Tales</title>. Shanghai,
+                    American Presbyterian Mission Press, 1909. </p>
+
+                <p xml:id="Vitale1908"> Guido Vitale, ed. <title>A First Reading Book for Students
+                        of Colloquial Chinese: Chinese Merry Tales</title>. 2nd ed. Peking,
+                    Pei-t’ang Press, 1908. </p>
+
+                <p xml:id="XLGJ"> 遊戲主人纂輯，粲然居士參訂。 <title>新鐫笑林廣記</title>，寶仁堂重梓，1761。 </p>
+
+                <p xml:id="XDH"> 石成金。<title>笑得好</title>， 收於<title>傳家寶四集</title>，1739。 </p>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <editorialDecl>
+                <p>I follow Woo’s numbering and compare the three versions of each tale.</p>
+                <p>I retain the original wording, character forms, punctuation and line breaks,
+                    except for the small punctuation marks in the Qing editions.</p>
+                <p>I mark uncertain readings with &lt;unclear&gt;.</p>
+                <p>I judge the central joke of each tale and annotate the textual changes that
+                    affect it.</p>
+            </editorialDecl>
+            <classDecl>
+                <taxonomy xml:id="humour" n="Humour preservation">
+                    <category xml:id="preserved">
+                        <catDesc>Preserved</catDesc>
+                    </category>
+                    <category xml:id="weakened">
+                        <catDesc>Weakened</catDesc>
+                    </category>
+                    <category xml:id="lost">
+                        <catDesc>Lost</catDesc>
+                    </category>
+                    <category xml:id="not-applicable">
+                        <catDesc>Not applicable</catDesc>
+                    </category>
+                </taxonomy>
+                <taxonomy xml:id="textualChanges" n="Textual changes and retention">
+                    <category xml:id="SUB">
+                        <catDesc>Lexical substitution</catDesc>
+                    </category>
+                    <category xml:id="OMI">
+                        <catDesc>Omission</catDesc>
+                    </category>
+                    <category xml:id="EXP">
+                        <catDesc>Explicitation</catDesc>
+                    </category>
+                    <category xml:id="NAR">
+                        <catDesc>Narrative alteration</catDesc>
+                    </category>
+                    <category xml:id="FOR">
+                        <catDesc>Formal alteration</catDesc>
+                    </category>
+                    <category xml:id="ADD">
+                        <catDesc>Addition</catDesc>
+                    </category>
+                    <category xml:id="RET">
+                        <catDesc>Retention</catDesc>
+                    </category>
+                </taxonomy>
+            </classDecl>
+        </encodingDesc>
     </teiHeader>
     <text>
         <body>
-         <div type="tale" n="IV" xml:id="t04">  
-            <div type="version" xml:id="t04-lzh" xml:lang="lzh-Hant" source="#XLGJ">
-          <head>書低</head>
-          <p>一生賃僧房讀書、每日遊玩、午後歸房、呼童取書來、童持文選、視<lb/>之曰<seg xml:id="t04-lzh-1">低</seg>、持漢書、視之曰<seg xml:id="t04-lzh-2">低</seg>、又持史記、視之曰<seg xml:id="t04-lzh-3">低</seg>、僧大詫曰、此三書<lb/>熟其一、足稱飽學、俱云<seg xml:id="t04-lzh-4">低</seg>何也、生曰我要睡、<seg xml:id="t04-lzh-5">取書作枕頭耳</seg>、</p>
-        </div>
-            <div type="version" xml:id="t04-cmn" xml:lang="cmn-Hant" source="#Vitale1908" ana="#preserved">
-          <head>第四書低</head>
-          <p>有個書生。在和尚廟裏讀書。頭一天早起出去遊玩去了。<lb/>午後進房。就叫書童兒拿書來。書童就拿了一本文選來。<lb/>書生說<seg xml:id="t04-cmn-1" corresp="#t04-lzh-1" ana="#RET">低</seg>。童兒又拿了一本漢書來。他仍舊嚷<seg xml:id="t04-cmn-2" corresp="#t04-lzh-2" ana="#RET">低</seg>。又拿了<lb/>一本史記來。他還說是<seg xml:id="t04-cmn-3" corresp="#t04-lzh-3" ana="#RET">低</seg>。因爲他的屋子和和尚緊連。和<lb/>尚聽他說這個話。就很詫異。過來就問這位書生。說。這三<lb/>樣兒書。要是念熟了一本。可以稱個飽學。閣下怎麼還說<lb/>是<seg xml:id="t04-cmn-4" corresp="#t04-lzh-4" ana="#EXP">低</seg>。這是甚麼緣故呢。書生說。我原要睡覺。<seg xml:id="t04-cmn-5" corresp="#t04-lzh-4" ana="#EXP">爲的是拿書<lb/>落起來。高高兒的。好當個枕頭</seg>。</p>
-          <note type="editorial" xml:lang="en">At first, 低 seems to mean that the books are too simple. Only at the end do we realise that they are too low to serve as a pillow.</note>                
+            <div type="tale" n="III" xml:id="t03">
+                <div type="version" xml:id="t03-lzh" xml:lang="lzh-Hant" source="#XLGJ">
+                    <head>訓子</head>
+                    <p>一富翁子不識字、人勸以延師訓之、<seg xml:id="t03-lzh-1">先學一字是一畫、次二字二畫、<lb />次三字三畫</seg>
+                        、其子便欣然投筆告父曰、兒已都曉字義、何用師為、<lb />父喜之乃謝去、一日父欲招<seg xml:id="t03-lzh-2">萬姓者</seg>
+                        飲、命子晨起治狀至午不見<lb />寫成、父往詢之、子恚曰、姓亦多矣、如何偏姓萬、自早至今、<seg xml:id="t03-lzh-3">纔得五<lb />
+                        百畫着哩</seg>、</p>
+                </div>
+                <div type="version" xml:id="t03-cmn" xml:lang="cmn-Hant" source="#Vitale1908"
+                    ana="#preserved">
+                    <head>第三訓子</head>
+                    <p>有一個有錢的老頭子。不認得字。別人勸他請了一位先<lb />生。好教訓他兒子。這個學生<seg xml:id="t03-cmn-1"
+                            corresp="#t03-lzh-1" ana="#RET">先學一字兒。就畫了一畫。二<lb />字。畫了兩畫。三字。畫了三畫</seg>
+                        。學生把筆擱下了。就告訴他<lb />父親說。這個字義兒。孩兒都明白了。要一位先生幹甚麼<lb />呢。他父親聽他說這個話。心裏狠樂。可就把先生辭了。這<lb />
+                        一天。他父親要請一位<seg xml:id="t03-cmn-2" corresp="#t03-lzh-2" ana="#RET">姓萬的朋友</seg>
+                        吃飯。叫他兒子一早<lb />寫個請帖。到了晌午。還沒有寫完哪。他父親就到了書房<lb />問他。說。這麼幾個字。也值得這麼費事。他兒子撅着嘴。就<lb />
+                        和他父親說。甚麼姓的朋友您交不得。您偏要交這麼一<lb />個姓萬的。您瞧。從早起我寫到這個時候兒咯。<seg xml:id="t03-cmn-3"
+                            corresp="#t03-lzh-3" ana="#EXP">我纔寫了<lb />五百畫。那兒就寫彀了一萬的數兒哪</seg>。</p>
+                    <note type="editorial" xml:lang="en">The earlier tale ends at five hundred
+                        strokes. In Vitale’s version, the boy says he needs ten thousand. The joke
+                        still works because in both versions he thinks he can write the surname 萬 by
+                        drawing ten thousand strokes.</note>
+                </div>
+                <div type="version" xml:id="t03-en" xml:lang="en" source="#Woo1909" ana="#weakened">
+                    <pb n="2" />
+                    <head>Chapter III.—The Easiest Way to Learn Chinese.<lb />
+                        <note type="original">(Teaching a Son 訓 子.)</note></head>
+                    <p>THERE was a wealthy old man who could not read or write.<lb />His friends
+                        advised him to engage a teacher to instruct<lb />his son. This student, <seg
+                            xml:id="t03-en-1" corresp="#t03-cmn-1" ana="#SUB">when he had learned
+                        one character,<lb />made a stroke with his pen; two characters, he made two<lb />strokes;
+                        and three characters, three strokes</seg>. Then he laid<lb />down his pen
+                        and told his father that he already knows all<lb />the characters and what
+                        is the use of engaging a teacher.<lb />When his father heard of this, he
+                        felt quite happy, and at once<lb />dismissed the teacher. On that day his
+                        father determined to<lb />invite <seg xml:id="t03-en-2" corresp="#t03-cmn-2">a
+                        friend named Man <note type="original" ana="#ADD">(萬 means ten thousand)</note></seg>
+                        to dinner.<lb />He told his son early in the morning to write out an
+                        invitation.<lb />Up to midday his son did not finish writing it. His father<lb />went
+                        to his study and asked why these few words has<lb />given him so much
+                        trouble. His son, with his mouth tightly<lb />closed, replied to his father,
+                        “Why do you not invite some one<lb />else instead of inviting a friend whose
+                        name is Man. Since<lb />early morning I have been writing till now, and I
+                        have made<lb />
+                        <seg xml:id="t03-en-3" corresp="#t03-cmn-3">only 500 strokes. Do you think
+                        it is so easy to complete the<lb />ten thousand strokes?</seg>”</p>
+                    <note type="editorial">Woo gives the meaning of 萬 in brackets. We can follow the
+                        boy’s mistake, though “one character” and “two characters” make it harder to
+                        see how he learnt his rule from the shapes of 一, 二 and 三.</note>
+                </div>
             </div>
-            <div type="version" xml:id="t04-en" xml:lang="en" source="#Woo1909" ana="#weakened">
-          <pb n="3"/>
-          <head>Chapter IV.—How Useful the Biggest Volumes May Be.<lb/><note type="original">(Simple Books 低 書.)</note></head>
-          <p>THERE was a scholar who studied in a monastery. On<lb/>the first day after rising, he went out for a little recrea-<lb break="no"/>tion. After midday he returned to his quarters and immediate-<lb break="no"/>ly called his servant to bring his books to him. The servant<lb/>brought him a volume of literature of the Liang Dynasty.<lb/>The scholar said: “It is <seg xml:id="t04-en-1" corresp="#t04-cmn-1" ana="#SUB">too simple</seg> for me.” The servant<lb/>again brought a book of the Han Dynasty. The scholar<lb/>again said: “<seg xml:id="t04-en-2" corresp="#t04-cmn-2" ana="#SUB">Too simple</seg>.” Again a book of history was<lb/>brought. He again said: “<seg xml:id="t04-en-3" corresp="#t04-cmn-3" ana="#SUB">Too simple</seg>.”</p>
-          <p rend="indent">As his room was next to that of a monk, the latter hear-<lb break="no"/>ing what he said, was surprised, and came over to question the<lb/>scholar saying: “These three books, if a person could commit<lb/>one of them to memory, he may consider himself learned.<lb/>Why do you say that it is <seg xml:id="t04-en-4" corresp="#t04-cmn-4" ana="#SUB">simple</seg>. What is your reason for<lb/>saying that?” He replied: “I wish to take a nap and<lb/>intended to <seg xml:id="t04-en-5" corresp="#t04-cmn-5">pile up the books to form a pillow</seg>.”</p>
-          <note type="editorial">“Too simple” loses the double meaning of 低, but the pillow still overturns the monk’s idea of the scholar.</note>
+            <div type="tale" n="IV" xml:id="t04">
+                <div type="version" xml:id="t04-lzh" xml:lang="lzh-Hant" source="#XLGJ">
+                    <head>書低</head>
+                    <p>一生賃僧房讀書、每日遊玩、午後歸房、呼童取書來、童持文選、視<lb />之曰<seg xml:id="t04-lzh-1">低</seg>、持漢書、視之曰<seg
+                            xml:id="t04-lzh-2">低
+                        </seg>、又持史記、視之曰<seg
+                            xml:id="t04-lzh-3">低
+                        </seg>、僧大詫曰、此三書<lb />
+                        熟其一、足稱飽學、俱云<seg xml:id="t04-lzh-4">低</seg>何也、生曰我要睡、<seg xml:id="t04-lzh-5">取書作枕頭耳</seg>
+                        、</p>
+                </div>
+                <div type="version" xml:id="t04-cmn" xml:lang="cmn-Hant" source="#Vitale1908"
+                    ana="#preserved">
+                    <head>第四書低</head>
+                    <p>有個書生。在和尚廟裏讀書。頭一天早起出去遊玩去了。<lb />午後進房。就叫書童兒拿書來。書童就拿了一本文選來。<lb />書生說<seg
+                            xml:id="t04-cmn-1" corresp="#t04-lzh-1" ana="#RET">低
+                        </seg>
+                        。童兒又拿了一本漢書來。他仍舊嚷<seg xml:id="t04-cmn-2" corresp="#t04-lzh-2" ana="#RET">低</seg>
+                        。又拿了<lb />一本史記來。他還說是<seg xml:id="t04-cmn-3" corresp="#t04-lzh-3" ana="#RET">低</seg>
+                        。因爲他的屋子和和尚緊連。和<lb />尚聽他說這個話。就很詫異。過來就問這位書生。說。這三<lb />
+                        樣兒書。要是念熟了一本。可以稱個飽學。閣下怎麼還說<lb />是<seg xml:id="t04-cmn-4" corresp="#t04-lzh-4"
+                            ana="#EXP">低
+                        </seg>。這是甚麼緣故呢。書生說。我原要睡覺。<seg
+                            xml:id="t04-cmn-5" corresp="#t04-lzh-5" ana="#EXP">爲的是拿書<lb />
+                        落起來。高高兒的。好當個枕頭</seg>。</p>
+                    <note type="editorial" xml:lang="en" target="#t04-cmn">At first, 低 seems to mean
+                        that the books are too simple. Only at the end do we realise that they are
+                        too low to serve as a pillow.</note>
+                </div>
+                <div type="version" xml:id="t04-en" xml:lang="en" source="#Woo1909" ana="#weakened">
+                    <pb n="3" />
+                    <head>Chapter IV.—How Useful the Biggest Volumes May Be.<lb />
+                        <note type="original">(Simple Books 低 書.)</note></head>
+                    <p>THERE was a scholar who studied in a monastery. On<lb />the first day after
+                        rising, he went out for a little recrea-<lb break="no" />tion. After midday
+                        he returned to his quarters and immediate-<lb break="no" />ly called his
+                        servant to bring his books to him. The servant<lb />brought him a volume of
+                        literature of the Liang Dynasty.<lb />The scholar said: “It is <seg
+                            xml:id="t04-en-1" corresp="#t04-cmn-1" ana="#SUB">too simple
+                        </seg>
+                        for me.” The servant<lb />again brought a book of the Han Dynasty. The
+                        scholar<lb />again said: “<seg xml:id="t04-en-2" corresp="#t04-cmn-2"
+                            ana="#SUB">Too simple
+                        </seg>.” Again a book of
+                        history was<lb />brought. He again said: “<seg xml:id="t04-en-3"
+                            corresp="#t04-cmn-3" ana="#SUB">Too simple
+                        </seg>
+                        .”</p>
+                    <p rend="indent">As his room was next to that of a monk, the latter hear-<lb
+                            break="no" />ing what he said, was surprised, and came over to question
+                        the<lb />scholar saying: “These three books, if a person could commit<lb />one
+                        of them to memory, he may consider himself learned.<lb />Why do you say that
+                        it is <seg xml:id="t04-en-4" corresp="#t04-cmn-4" ana="#SUB">simple</seg>.
+                        What is your reason for<lb />saying that?” He replied: “I wish to take a nap
+                        and<lb />intended to <seg xml:id="t04-en-5" corresp="#t04-cmn-5">pile up the
+                        books to form a pillow</seg>.”</p>
+                    <note type="editorial" xml:lang="en" target="#t04-en">“Too simple” loses the
+                        double meaning of 低, but the pillow still overturns the monk’s idea of the
+                        scholar.</note>
+                </div>
             </div>
-         </div>
-         <div type="tale" n="LXVIII" xml:id="t68">
-            <div type="version" xml:id="t68-lzh" xml:lang="lzh-Hant" source="#XDH">
-          <head>不打官事　<note type="original">笑說晦氣話的</note></head>
-          <p>徽州人連年打官事甚是怨恨、除夕父子三人議曰<lb/>明日新年要各說一吉利話、保佑來年行好運不惹<lb/>官事何如、兒曰父親說父曰<seg xml:id="t68-lzh-1">今年好</seg>、長子曰<seg xml:id="t68-lzh-2">晦氣少</seg>、<lb/>次子曰<seg xml:id="t68-lzh-3">不得打官事</seg>、共三句十一字寫一長條貼中<lb/>堂令人念誦以取吉利清早女壻來拜年見帖分為<lb/>兩句、上五、下六、念云、<seg xml:id="t68-lzh-4">今年好晦氣、少不得打官事</seg>、<lb/><note type="original">到人家内出言、俱要留心、好話多說、壞話莫說、但<lb/>每多忌諱之人、常以語言而生嫌疑、不可不慎也、</note></p>
-        </div>
-            <div type="version" xml:id="t68-cmn" xml:lang="cmn-Hant" source="#Vitale1908" ana="#preserved">
-          <head>第六十八不打官司</head>
-          <p>有一個安徽人。連年的打官司。實在是怨恨。到了年底三<lb/>十兒這天。父子爺兒三。計較計較。說明兒個初一就是新<lb/>年。每人要說句吉祥的話兒。保佑着來年行好運。不惹官<lb/>司好不好。大兒子說。就請父親先說。他父親就說了。<seg xml:id="t68-cmn-1" corresp="#t68-lzh-1" ana="#RET">今年<lb/>好</seg>。大兒子跟着也說了。<seg xml:id="t68-cmn-2" corresp="#t68-lzh-2" ana="#RET">晦氣少</seg>。二兒子也說了。<seg xml:id="t68-cmn-3" corresp="#t68-lzh-3" ana="#RET">不得打官<lb/>司</seg>。共是三句。十一個字。就寫了個紙條兒。貼在堂屋裏。爲<lb/>得是教人念誦。取個吉利兒。可巧清早女婿來拜年。瞧見<lb/>了這個條兒。就分作兩句。上五下六這麼一念說。<seg xml:id="t68-cmn-4" corresp="#t68-lzh-4" ana="#RET">今年好<lb/>晦氣。少不得打官司</seg>。</p>
-          <note type="editorial" xml:lang="en">Both versions put a pause after 氣. When 少 is read together with 不得, the meaning changes from hoping to avoid lawsuits to saying that lawsuits are inevitable.</note>
-        </div>
-            <div type="version" xml:id="t68-en" xml:lang="en" source="#Woo1909" ana="#preserved">
-          <pb n="36"/>
-          <head>Chapter LXVIII.—Difference in Punctuations.<lb/><note type="original">(不 打 官 司.)</note></head>
-          <p>ONCE there was an On-whai man who was always engaged<lb/>in law-suits, which he detested. At the end of the<lb/>year, on the 30th of the 12th Moon, the father and two sons<lb/>held a consultation together and said: “To-morrow is the first<lb/>day of the New Year; each one of us should repeat some lucky<lb/>sentence, hoping that the coming year will be accompanied<lb/>with good luck and we will not be engaged in law-suits; is<lb/>that not well?” The eldest son said: “Let father repeat the<lb/>first sentence.” The father said: “This is a good year”<lb/><note type="original" xml:id="t68-en-1" corresp="#t68-cmn-1" ana="#RET">(今 年 好)</note>. The son followed saying: “I hope there will be<lb/>fewer afflictions” <note type="original" xml:id="t68-en-2" corresp="#t68-cmn-2" ana="#RET">(晦 氣 少)</note>. The second son said: “Not to<lb/>engage in law-suits this year” <note type="original" xml:id="t68-en-3" corresp="#t68-cmn-3" ana="#RET">(不 得 打 官 司)</note>. These form<lb/>three sentences of eleven characters. They wrote them on<lb/>a strip of paper, which was pasted in their guest room, so that<lb/>people might repeat them to insure prosperity. Early in the<lb/>morning his son-in-law happened to come to make a New Year<lb/>call; he saw the strip of paper and divided the writing on<lb/>the wall into two sentences, the first containing five characters<lb/>and the second six characters, and read them thus: “There<lb/>will be more afflictions this year, and law-suits are inevitable”<lb/><note type="original" xml:id="t68-en-4" corresp="#t68-cmn-4" ana="#RET">(今 年 好 晦 氣, 少 不 得 打 官 司)</note>.</p>
-          <note type="editorial">Woo writes the eleven Chinese characters twice. Readers can see how the three wishes become two predictions with different punctuation.</note>
-        </div>
-         </div>
-         <div type="tale" n="LXX" xml:id="t70">  
-            <div type="version" xml:id="t70-lzh" xml:lang="lzh-Hant" source="#XDH">
-          <head>看上了你</head>
-          <p>一庸醫娶妻生男女二人一日醫死了人的兒子遂<lb/>以子賠之又醫死了人的女兒、復以女賠之只剩一<lb/>妻在家、淒凉不堪忽有人敲門請<seg xml:id="t70-lzh-1">看病</seg>、醫問<seg xml:id="t70-lzh-2">看何人</seg><lb/>答曰敝房醫對妻哭曰不好了又有人<seg xml:id="t70-lzh-3">看上你了</seg>、<lb/><note type="original">　庸醫不明脈藥病源便大膽掛牌行道醫死了人<lb/>　的兒女妻房、必然要將自己的兒女妻房還人、天<lb/>　理果報、一毫也不差錯此等做孽事切不可做、</note></p>
-        </div>
-            <div type="version" xml:id="t70-cmn" xml:lang="cmn-Hant" source="#Vitale1908" ana="#weakened">
-          <head>第七十看上你了</head>
-          <p>有一個糊塗大夫。成家之後。生了一個姑娘。一個小子。這<lb/>天把人家兒子給治死了。人家不依他。就把他的兒子。賠<lb/>還人家了。可巧他治又死了別人的一個女孩兒。他就又<lb/>把自己的姑娘。也賠了人家了。家裏頭就剩了他一個媳<lb/>婦了。兩口子凄凄凉凉。正在那難過的時候兒。忽然又有<lb/>人拍門請大夫。他就本人兒出去問那個人。說<seg xml:id="t70-cmn-1" corresp="#t70-lzh-1 #t70-lzh-2" ana="#SUB">給誰瞧病</seg><lb/>啊。那個人說。就是賤内。大夫進了屋子。哭着和他媳婦兒<lb/>說。可不好了。准是有人又<seg xml:id="t70-cmn-2" corresp="#t70-lzh-3" ana="#RET">看上你了</seg>。</p>
-          <note type="editorial" xml:lang="en">看病 and 看何人 echo 看上你了. The verb 瞧 has the same meaning as 看, but here breaks this echo.</note>
-        </div>
-            <div type="version" xml:id="t70-en" xml:lang="en" source="#Woo1909" ana="#preserved">
-          <pb n="37"/>
-          <head>Chapter LXX.—Bad Luck for a Doctor. <note type="original">(看 上 你 了.)</note></head>
-          <p>ONCE there was an unskillful doctor. After his marriage, a<lb/>daughter was born to him. One day one of his<lb/>patients died under his care. The relatives of the deceased<lb/>would not stand this, so the doctor gave away his own son to<lb/>replace the dead one. Again he happened to kill some one<lb/>else’s daughter by his medicine; he gave away his own<lb/>daughter to the deceased’s family. He had only a wife left at<lb/>home. The couple were in grief. Just at they were in the<lb/>moment of deep sorrow, some one knocked at the door to call<lb/>the doctor, who went to the door himself and asked: “<seg xml:id="t70-en-1" corresp="#t70-cmn-1">Who is<lb/>it that requires medical treatment</seg>?” The man answered: “It<lb/>is my wife.” The doctor went into the house and said to his<lb/>wife: “Bad luck on us; surely there must be some one who<lb/><seg xml:id="t70-en-2" corresp="#t70-cmn-2" ana="#SUB">admires you</seg>.”</p>
-          <note type="editorial">The Mandarin version has already lost the repeated 看. “Admires you” keeps the remaining joke that the visitor wants the doctor’s wife as compensation.</note>
-        </div>
-             
-         </div>
+            <div type="tale" n="XVIII" xml:id="t18">
+                <div type="version" xml:id="t18-lzh" xml:lang="lzh-Hant" source="#XLGJ">
+                    <head>直背</head>
+                    <p>一瞎子、一矮子、一㾃子、吃酒爭坐、各曰、說得大話的便坐頭一位、<lb />瞎子曰、<seg xml:id="t18-lzh-1">我目中無人</seg>
+                        、該我坐、矮子曰、<seg xml:id="t18-lzh-2">我不比常<note type="original">長仝音</note>人</seg>
+                        、該我坐、㾃<lb />子曰、不要爭、算來你們都是<seg xml:id="t18-lzh-3">直背、<note type="original">姪背仝音</note></seg>
+                        自然該讓我坐、</p>
+                </div>
+                <div type="version" xml:id="t18-cmn" xml:lang="cmn-Hant" source="#Vitale1908"
+                    ana="#weakened">
+                    <head>第十八爭座位</head>
+                    <p>有一天瞎子矮子羅鍋子三個人。因爲喝酒。都爭那一個<lb />上座兒。三個人說。偺們這麼着。誰能說一句大話。就讓他<lb />
+                        在上首裏。座第一位。好不好。瞎子說我先說。<seg xml:id="t18-cmn-1" corresp="#t18-lzh-1" ana="#RET">
+                        我的目中無<lb />人</seg>。該我坐。矮子說。<seg xml:id="t18-cmn-2" corresp="#t18-lzh-2"
+                            ana="#SUB #OMI">我非平常人可比
+                        </seg>。還是得讓我。羅鍋子<lb />
+                        說。你們倆別爭了。你們都是<seg xml:id="t18-cmn-3" corresp="#t18-lzh-3" ana="#RET">直背<note
+                                type="original">姪輩
+                            </note></seg>
+                        。自然還是該我上坐。</p>
+                    <note type="editorial" xml:lang="en">The blind man says 目中無人, literally “I see
+                        no one”. It also means he looks down on everyone. The short man says he is
+                        no ordinary man. In Chinese, 常 (“ordinary”) and 長 (“tall”) sound alike, so
+                        he can also be heard admitting he is short. Vitale leaves out the note that
+                        points out this pun. The last speaker calls the other two 直背 (“straight
+                        backs”), which sounds like 姪輩 (“nephews”). As their “uncle”, he claims the
+                        seat of honour.</note>
+                </div>
+                <div type="version" xml:id="t18-en" xml:lang="en" source="#Woo1909" ana="#weakened">
+                    <pb n="10" />
+                    <head>Chapter XVIII.—Disputing about Etiquette. <note type="original">(爭 坐 位.)</note></head>
+                    <p>ONE day a blindman, a dwarf, and a humpback, three of them,<lb />while they
+                        were about to sit down to a feast, clamoured<lb />for a seat of honour. They
+                        said: “We will agree to this: the<lb />one who could tell the biggest lie,
+                        will be allowed to occupy<lb />the highest seat. Is that not a good plan?”
+                        The blindman<lb />said: “I will have the first say; <seg xml:id="t18-en-1"
+                            corresp="#t18-cmn-1" ana="#SUB">the pupil of my eyes has no<lb />
+                        reflection <note type="original" ana="#ADD">(人 man)</note>.” <note
+                                type="original" ana="#ADD">(Also means, there is no one equal to<lb />
+                        himself.)</note></seg> The dwarf said: “<seg xml:id="t18-en-2"
+                            corresp="#t18-cmn-2" ana="#SUB">I cannot be compared with an<lb />ordinary
+                        man</seg>, therefore you two have to make room for me.”<lb />The humpback
+                        said: “You two need not dispute; you both are<lb />
+                        <seg xml:id="t18-en-3" corresp="#t18-cmn-3" ana="#SUB">straight backed <note
+                                type="original" ana="#ADD">(Chi bai 姪 輩 also means nephew, a lower<lb />
+                        generation)</note></seg>; naturally I should have the seat of honor.”</p>
+                    <note type="editorial">Woo explains the blind man’s and the hunchback’s jokes in
+                        parentheses. However, the English word “ordinary” has no connection with
+                        height, so the short man’s pun is lost.</note>
+                </div>
+            </div>
+            <div type="tale" n="L" xml:id="t50">
+                <div type="version" xml:id="t50-lzh" xml:lang="lzh-Hant" source="#XLGJ">
+                    <head>作揖</head>
+                    <p>兩親家相遇于途、一性急、一性緩、性緩者、<seg xml:id="t50-lzh-1">長揖至地</seg>、口中謝曰、<seg
+                            xml:id="t50-lzh-2">新<lb />年拜節奉擾、元宵觀燈又奉擾、端午看龍舟、中秋玩月、重陽賞菊</seg>、<lb />
+                        節〻奉擾、未曾報答、愧不可言、及說畢而起、已半晌矣、性急者苦<lb />其太煩、早先避去性緩者視之不見、問人曰敝親家是幾時去的、<lb />人曰、<seg
+                            xml:id="t50-lzh-3">看燈之後
+                        </seg>、就不見了<seg
+                            xml:id="t50-lzh-4">已去大半年矣
+                        </seg>、</p>
+                </div>
+                <div type="version" xml:id="t50-cmn" xml:lang="cmn-Hant" source="#Vitale1908"
+                    ana="#weakened">
+                    <head>第五十作揖</head>
+                    <p>有兩位親家。一個性急。一個性慢。這天在道兒上遇見了。<lb />這個慢性兒親家。就給那個急性子的親家。<seg xml:id="t50-cmn-1"
+                            corresp="#t50-lzh-1">一恭到地
+                        </seg>。說<lb />
+                        <seg xml:id="t50-cmn-2" corresp="#t50-lzh-2" ana="#OMI">
+                        正月逛燈擾元宵。五月節又賞粽子。八月中秋。又送我月<lb />餅菓子</seg>。這麼屢次的叨擾。我還沒有回敬哪。實在是討愧<lb />
+                        的很。他交代完了這套話。這纔直起腰來。誰知道性急的<lb />親家嫌煩。早躱開了。慢性兒的親家。一瞧沒有人了。就問<lb />
+                        別人。說我們舍親。是甚麼時候兒走的。那傍邊兒人說。就<lb />打你們<seg xml:id="t50-cmn-3"
+                            corresp="#t50-lzh-3" ana="#RET">逛燈之後
+                        </seg>。他就走了。<seg
+                            xml:id="t50-cmn-4" corresp="#t50-lzh-4" ana="#SUB">已經走了多半天咯
+                        </seg>
+                        。</p>
+                    <note type="editorial" xml:lang="en">The bow still lasts through a list of
+                        festivals. In the earlier tale, “more than half a year” counts the months
+                        since the lanterns. Vitale shortens the list and changes 年 to 天. The wait is
+                        still absurd, but the calendar no longer supplies the punchline.</note>
+                </div>
+                <div type="version" xml:id="t50-en" xml:lang="en" source="#Woo1909" ana="#preserved">
+                    <pb n="26" />
+                    <head>Chapter L.—The Hasty Man. <note type="original">(作 揖.)</note></head>
+                    <p>THERE were two relatives, one of them hasty and the<lb />other slow in their
+                        tempers. One day they met on<lb />the road. The relative with slow temper <seg
+                            xml:id="t50-en-1" corresp="#t50-cmn-1">bowed low to<lb />the ground</seg>
+                        to the relative with quick temper and said: “In<lb />
+                        <seg xml:id="t50-en-2" corresp="#t50-cmn-2">the first moon we view the
+                        lanterns <note type="original">(逛 燈)</note> and feast on<lb />dumplings <note
+                                type="original">(元 宵)
+                            </note>. During the
+                        fifth moon festival rice<lb />puddings are presented to me <note
+                                type="original">(粽 子)
+                            </note>, and during
+                        the festival<lb />of the autumnal equinox moon cakes and fruits are
+                        presented<lb />to me</seg>. At various times I have accepted many good
+                        things,<lb />but I have not yet returned your compliments. Really I<lb />feel
+                        very sorry.” After repeating all these words, he then<lb />straightened his
+                        back. Alas! the relative with hasty temper<lb />could not stand this
+                        boredom, and had already moved away.<lb />The man with the slow temper
+                        looked and found him gone;<lb />then he asked: “When did my relative go
+                        away?” The<lb />bystanders replied: “He left <seg xml:id="t50-en-3"
+                            corresp="#t50-cmn-3" ana="#EXP">after you said that you viewed<lb />the
+                        lanterns</seg>. <seg xml:id="t50-en-4" corresp="#t50-cmn-4">He has now been
+                        away half a day</seg>.”</p>
+                    <note type="editorial">Woo keeps Vitale’s “half a day”, so the joke still
+                        depends on how long the man takes to finish his bow.</note>
+                </div>
+            </div>
+            <div type="tale" n="LV" xml:id="t55">
+                <div type="version" xml:id="t55-lzh" xml:lang="lzh-Hant" source="#XDH">
+                    <head>陝西詩 <note type="original">笑做歪詩的</note></head>
+                    <p>三個陝西人同在花園裏閒坐、忽一人云、咱們今日<lb />閒着、何不各做一首詩耍耍、就以園中石榴竹子鷺<lb />鷥為題、一人題石榴云、<seg
+                            xml:id="t55-lzh-1">青枝綠<note type="original">音榴</note>葉開紅<note
+                                type="original">音渾
+                            </note>花</seg>、<seg
+                            xml:id="t55-lzh-2">咱家園<lb />裏也有他</seg>
+                        <seg xml:id="t55-lzh-3">三日兩日不<note type="original">音布</note>看見</seg>
+                        <seg xml:id="t55-lzh-4">枝上結個大格<note type="original">音哥</note>答<lb />
+                            <note type="original">音打平声</note></seg>一人題竹云<seg xml:id="t55-lzh-5">青枝綠<note
+                                type="original">音溜
+                            </note>葉不<note
+                                type="original">音布
+                            </note>開花</seg>
+                        <seg xml:id="t55-lzh-6">咱家園裏<lb />也有他</seg>、<seg xml:id="t55-lzh-7">有朝一日大風刮<note
+                                type="original">音剮
+                            </note></seg>、<seg
+                            xml:id="t55-lzh-8">革落<note type="original">平声</note>革落又革落</seg>、一<lb />
+                        人題鷺鷥云、<seg xml:id="t55-lzh-9">慣在水邊捉魚蝦</seg>、<seg xml:id="t55-lzh-10">雪裏飛來不<note
+                                type="original">音布
+                            </note>見他</seg><lb />
+                        <seg xml:id="t55-lzh-11">他家、老子咱認得</seg>、<seg xml:id="t55-lzh-12">頭上有個大紅<note
+                                type="original">音渾
+                            </note>疤</seg>、<note
+                            type="original">要學陝西人說話纔發笑
+                        </note><lb />
+                        <note type="original">若做出這樣好詩、絕是天下第一等詩翁</note></p>
+                </div>
+                <div type="version" xml:id="t55-cmn" xml:lang="cmn-Hant" source="#Vitale1908"
+                    ana="#weakened">
+                    <head>第五十五陝西詩</head>
+                    <p>有三個陝西人。在花園子裏閒坐。這個人說。偺們今兒閒<lb />着。爲甚麼不每人作一首詩。那不有趣兒嗎。偺們就拿着<lb />
+                        園子裏的石榴竹子鷺鷥。作個題目好不好。等我先作一<lb />首石榴詩。你們聽一聽。他就說了。<seg xml:id="t55-cmn-1"
+                            corresp="#t55-lzh-1" ana="#RET #SUB #OMI">青枝綠<note type="original">綠念溜</note>
+                        葉開紅花</seg>。<seg xml:id="t55-cmn-2" corresp="#t55-lzh-2" ana="#RET">咱家<lb />
+                        園裏也有他</seg>。<seg xml:id="t55-cmn-3" corresp="#t55-lzh-3" ana="#OMI">三日兩日不看見</seg>
+                        。<seg xml:id="t55-cmn-4" corresp="#t55-lzh-4" ana="#SUB #OMI">枝上結個大疙<note
+                                type="original">疙念嘎
+                            </note>疸</seg>。那個人<lb />
+                        說。我作竹子詩。他說。<seg xml:id="t55-cmn-5" corresp="#t55-lzh-5" ana="#RET #OMI">青枝綠葉不開花</seg>
+                        。<seg xml:id="t55-cmn-6" corresp="#t55-lzh-6" ana="#RET">咱家園裏也有他</seg>。<lb />
+                        <seg xml:id="t55-cmn-7" corresp="#t55-lzh-7" ana="#OMI">有朝一日大風颳</seg>。<seg
+                            xml:id="t55-cmn-8" corresp="#t55-lzh-8" ana="#RET #SUB">革落<note
+                                type="original">念嘎拉
+                            </note>革落又革落</seg>
+                        。這第三的說。石榴竹<lb />子。都教你們作了。看看我的鷺鷥詩好不好。他說。鷺鷥是<lb />
+                        <seg xml:id="t55-cmn-9" corresp="#t55-lzh-9" ana="#RET">慣在水邊捉魚蝦</seg>。<seg
+                            xml:id="t55-cmn-10" corresp="#t55-lzh-10" ana="#OMI">雪裏飛來不見他
+                        </seg>
+                        。<seg xml:id="t55-cmn-11" corresp="#t55-lzh-11" ana="#RET">他家老子咱認得</seg>。<seg
+                            xml:id="t55-cmn-12" corresp="#t55-lzh-12" ana="#RET">頭<lb />上有個大紅<note
+                                type="original">紅念渾
+                            </note>疤</seg>。</p>
+                    <note type="editorial" xml:lang="en">The first two poets still use almost the
+                        same opening, changing 開 to 不開. Vitale gives fewer pronunciation hints and
+                        drops both the instruction to imitate the speakers’ accent and the mock
+                        praise at the end. The repeated lines are easy to hear, but readers have
+                        less help in performing them.</note>
+                </div>
+                <div type="version" xml:id="t55-en" xml:lang="en" source="#Woo1909" ana="#lost">
+                    <pb n="28" />
+                    <head>Chapter LV.—Shensi Poetry. <note type="original">(陝 西 詩.)</note></head>
+                    <lg>
+                        <l>Three Shensi men one summer day</l>
+                        <l>Sat in a garden fair.</l>
+                        <l>Said one: “We’ve nothing else to do</l>
+                        <l>As we sit idly here.</l>
+                        <l>Why should not each compose a rhyme,</l>
+                        <l>And so we’ll gaily pass the time?</l>
+                    </lg>
+                    <lg>
+                        <l>Here is the pomegranate tree,</l>
+                        <l>And there the bamboo grove.</l>
+                        <l>And yonder are the cormorants</l>
+                        <l>Seeking the fish they love.</l>
+                        <pb n="29" />
+                        <l>Be these our themes and I will try</l>
+                        <l>To turn the flowers to poetry,</l>
+                        <l>And afterwards you two shall chant</l>
+                        <l>The bamboo and the cormorant.”</l>
+                    </lg>
+                    <lg>
+                        <head>THE POMEGRANATE.</head>
+                        <l>
+                            <seg xml:id="t55-en-1" corresp="#t55-cmn-1" ana="#OMI">Mid branches dark
+                                and leafy green</seg>
+                        </l>
+                        <l>
+                            <seg xml:id="t55-en-2" corresp="#t55-cmn-1">Open the ruddy flowers.</seg>
+                        </l>
+                        <l>
+                            <seg xml:id="t55-en-3" corresp="#t55-cmn-2">In our old garden too
+                                they’re seen</seg>
+                        </l>
+                        <l>
+                            <seg xml:id="t55-en-4" corresp="#t55-cmn-2">Bright’ning the sunny hours.</seg>
+                        </l>
+                        <l>
+                            <seg xml:id="t55-en-5" corresp="#t55-cmn-3">Then for a space we do not
+                                see</seg>
+                        </l>
+                        <l>
+                            <seg xml:id="t55-en-6" corresp="#t55-cmn-3">Their beauty rich and rare,</seg>
+                        </l>
+                        <l>
+                            <seg xml:id="t55-en-7" corresp="#t55-cmn-4">But soon again upon the tree</seg>
+                        </l>
+                        <l>
+                            <seg xml:id="t55-en-8" corresp="#t55-cmn-4" ana="#SUB #OMI">Burst forth
+                                the florets fair.</seg>
+                        </l>
+                    </lg>
+                    <lg>
+                        <head>THE BAMBOO.</head>
+                        <l>
+                            <seg xml:id="t55-en-9" corresp="#t55-cmn-5" ana="#FOR">On branches dark,
+                                mid leafy green</seg>
+                        </l>
+                        <l>
+                            <seg xml:id="t55-en-10" corresp="#t55-cmn-5 #t55-cmn-6" ana="#FOR #OMI">No
+                                lovely flowers are seen,</seg>
+                        </l>
+                        <l>
+                            <seg xml:id="t55-en-11" corresp="#t55-cmn-7" ana="#SUB">But daily when
+                                the dawn winds blow,</seg>
+                        </l>
+                        <l>
+                            <seg xml:id="t55-en-12" corresp="#t55-cmn-8">The branches swaying to and
+                                fro,</seg>
+                        </l>
+                        <l>
+                            <seg xml:id="t55-en-13" corresp="#t55-cmn-8" ana="#FOR #OMI">Sing low
+                                “Kalo, Kalo.”</seg>
+                        </l>
+                    </lg>
+                    <lg>
+                        <head>THE CORMORANTS.</head>
+                        <l>
+                            <seg xml:id="t55-en-14" corresp="#t55-cmn-9">He stands upon the water’s
+                                brim</seg>
+                        </l>
+                        <l>
+                            <seg xml:id="t55-en-15" corresp="#t55-cmn-9">Catching the fish that
+                                rise.</seg>
+                        </l>
+                        <l>
+                            <seg xml:id="t55-en-16" corresp="#t55-cmn-10">But who can catch a
+                                glimpse of him</seg>
+                        </l>
+                        <l>
+                            <seg xml:id="t55-en-17" corresp="#t55-cmn-10">As from the snow he flies.</seg>
+                        </l>
+                        <l>
+                            <seg xml:id="t55-en-18" corresp="#t55-cmn-11" ana="#SUB">Yonder’s the
+                                old bird in his nest.</seg>
+                        </l>
+                        <l>
+                            <seg xml:id="t55-en-19" corresp="#t55-cmn-12" ana="#SUB #OMI">We know
+                                him by his ruddy crest.</seg>
+                        </l>
+                    </lg>
+                    <note type="editorial">Woo gives the three poems English rhymes. The lump on the
+                        branch becomes flowers and the red scar becomes a crest. “Kalo, Kalo” still
+                        echoes the sound of the bamboo, but the pronunciation notes are gone. I read
+                        the imitation of a local accent as the main joke. A reader who finds the
+                        repeated openings funny may still hear part of it.</note>
+                </div>
+            </div>
+            <div type="tale" n="LXVIII" xml:id="t68">
+                <div type="version" xml:id="t68-lzh" xml:lang="lzh-Hant" source="#XDH">
+                    <head>不打官事 <note type="original">笑說晦氣話的</note></head>
+                    <p>徽州人連年打官事甚是怨恨、除夕父子三人議曰<lb />明日新年要各說一吉利話、保佑來年行好運不惹<lb />官事何如、兒曰父親說父曰<seg
+                            xml:id="t68-lzh-1">今年好
+                        </seg>、長子曰<seg
+                            xml:id="t68-lzh-2">晦氣少
+                        </seg>、<lb />次子曰<seg
+                            xml:id="t68-lzh-3">不得打官事
+                        </seg>、共三句十一字寫一長條貼中<lb />
+                        堂令人念誦以取吉利清早女壻來拜年見帖分為<lb />兩句、上五、下六、念云、<seg xml:id="t68-lzh-4">今年好晦氣、少不得打官事</seg>
+                        、<lb />
+                        <note type="original">到人家内出言、俱要留心、好話多說、壞話莫說、但<lb />每多忌諱之人、常以語言而生嫌疑、不可不慎也、</note></p>
+                </div>
+                <div type="version" xml:id="t68-cmn" xml:lang="cmn-Hant" source="#Vitale1908"
+                    ana="#preserved">
+                    <head>第六十八不打官司</head>
+                    <p>有一個安徽人。連年的打官司。實在是怨恨。到了年底三<lb />十兒這天。父子爺兒三。計較計較。說明兒個初一就是新<lb />
+                        年。每人要說句吉祥的話兒。保佑着來年行好運。不惹官<lb />司好不好。大兒子說。就請父親先說。他父親就說了。<seg
+                            xml:id="t68-cmn-1" corresp="#t68-lzh-1" ana="#RET">今年<lb />好</seg>
+                        。大兒子跟着也說了。<seg xml:id="t68-cmn-2" corresp="#t68-lzh-2" ana="#RET">晦氣少</seg>
+                        。二兒子也說了。<seg xml:id="t68-cmn-3" corresp="#t68-lzh-3" ana="#RET">不得打官<lb />司</seg>
+                        。共是三句。十一個字。就寫了個紙條兒。貼在堂屋裏。爲<lb />得是教人念誦。取個吉利兒。可巧清早女婿來拜年。瞧見<lb />
+                        了這個條兒。就分作兩句。上五下六這麼一念說。<seg xml:id="t68-cmn-4" corresp="#t68-lzh-4"
+                            ana="#RET">今年好<lb />晦氣。少不得打官司</seg>。</p>
+                    <note type="editorial" xml:lang="en" target="#t68-cmn">Both versions put a pause
+                        after 氣. When 少 is read together with 不得, the meaning changes from hoping to
+                        avoid lawsuits to saying that lawsuits are inevitable.</note>
+                </div>
+                <div type="version" xml:id="t68-en" xml:lang="en" source="#Woo1909" ana="#preserved">
+                    <pb n="36" />
+                    <head>Chapter LXVIII.—Difference in Punctuations.<lb />
+                        <note type="original">(不 打 官 司.)</note></head>
+                    <p>ONCE there was an On-whai man who was always engaged<lb />in law-suits, which
+                        he detested. At the end of the<lb />year, on the 30th of the 12th Moon, the
+                        father and two sons<lb />held a consultation together and said: “To-morrow
+                        is the first<lb />day of the New Year; each one of us should repeat some
+                        lucky<lb />sentence, hoping that the coming year will be accompanied<lb />with
+                        good luck and we will not be engaged in law-suits; is<lb />that not well?”
+                        The eldest son said: “Let father repeat the<lb />first sentence.” The father
+                        said: “This is a good year”<lb />
+                        <note type="original" xml:id="t68-en-1" corresp="#t68-cmn-1" ana="#RET">(今 年
+                        好)</note>. The son followed saying: “I hope there will be<lb />fewer
+                        afflictions” <note type="original" xml:id="t68-en-2" corresp="#t68-cmn-2"
+                            ana="#RET">(晦 氣 少)
+                        </note>. The second son said:
+                        “Not to<lb />engage in law-suits this year” <note type="original"
+                            xml:id="t68-en-3" corresp="#t68-cmn-3" ana="#RET">(不 得 打 官 司)
+                        </note>.
+                        These form<lb />three sentences of eleven characters. They wrote them on<lb />a
+                        strip of paper, which was pasted in their guest room, so that<lb />people
+                        might repeat them to insure prosperity. Early in the<lb />morning his
+                        son-in-law happened to come to make a New Year<lb />call; he saw the strip
+                        of paper and divided the writing on<lb />the wall into two sentences, the
+                        first containing five characters<lb />and the second six characters, and
+                        read them thus: “There<lb />will be more afflictions this year, and
+                        law-suits are inevitable”<lb />
+                        <note type="original" xml:id="t68-en-4" corresp="#t68-cmn-4" ana="#RET">(今 年
+                        好 晦 氣, 少 不 得 打 官 司)</note>.</p>
+                    <note type="editorial" xml:lang="en" target="#t68-en">Woo writes the eleven
+                        Chinese characters twice. Readers can see how the three wishes become two
+                        predictions with different punctuation.</note>
+                </div>
+            </div>
+            <div type="tale" n="LXX" xml:id="t70">
+                <div type="version" xml:id="t70-lzh" xml:lang="lzh-Hant" source="#XDH">
+                    <head>看上了你</head>
+                    <p>一庸醫娶妻生男女二人一日醫死了人的兒子遂<lb />以子賠之又醫死了人的女兒、復以女賠之只剩一<lb />妻在家、淒凉不堪忽有人敲門請<seg
+                            xml:id="t70-lzh-1">看病
+                        </seg>、醫問<seg
+                            xml:id="t70-lzh-2">看何人
+                        </seg><lb />
+                        答曰敝房醫對妻哭曰不好了又有人<seg xml:id="t70-lzh-3">看上你了</seg>、<lb />
+                        <note type="original"> 庸醫不明脈藥病源便大膽掛牌行道醫死了人<lb /> 的兒女妻房、必然要將自己的兒女妻房還人、天<lb />
+                        理果報、一毫也不差錯此等做孽事切不可做、</note></p>
+                </div>
+                <div type="version" xml:id="t70-cmn" xml:lang="cmn-Hant" source="#Vitale1908"
+                    ana="#weakened">
+                    <head>第七十看上你了</head>
+                    <p>有一個糊塗大夫。成家之後。生了一個姑娘。一個小子。這<lb />天把人家兒子給治死了。人家不依他。就把他的兒子。賠<lb />
+                        還人家了。可巧他治又死了別人的一個女孩兒。他就又<lb />把自己的姑娘。也賠了人家了。家裏頭就剩了他一個媳<lb />
+                        婦了。兩口子凄凄凉凉。正在那難過的時候兒。忽然又有<lb />人拍門請大夫。他就本人兒出去問那個人。說<seg xml:id="t70-cmn-1"
+                            corresp="#t70-lzh-1 #t70-lzh-2" ana="#SUB">給誰瞧病
+                        </seg>
+                        <lb />啊。那個人說。就是賤内。大夫進了屋子。哭着和他媳婦兒<lb />說。可不好了。准是有人又<seg xml:id="t70-cmn-2"
+                            corresp="#t70-lzh-3" ana="#RET">看上你了
+                        </seg>。</p>
+                    <note type="editorial" xml:lang="en" target="#t70-cmn">看病 and 看何人 echo 看上你了. The
+                        verb 瞧 has the same meaning as 看, but here breaks this echo.</note>
+                </div>
+                <div type="version" xml:id="t70-en" xml:lang="en" source="#Woo1909" ana="#preserved">
+                    <pb n="37" />
+                    <head>Chapter LXX.—Bad Luck for a Doctor. <note type="original">(看 上 你 了.)</note></head>
+                    <p>ONCE there was an unskillful doctor. After his marriage, a<lb />daughter was
+                        born to him. One day one of his<lb />patients died under his care. The
+                        relatives of the deceased<lb />would not stand this, so the doctor gave away
+                        his own son to<lb />replace the dead one. Again he happened to kill some one<lb />else’s
+                        daughter by his medicine; he gave away his own<lb />daughter to the
+                        deceased’s family. He had only a wife left at<lb />home. The couple were in
+                        grief. Just at they were in the<lb />moment of deep sorrow, some one knocked
+                        at the door to call<lb />the doctor, who went to the door himself and asked:
+                        “<seg xml:id="t70-en-1" corresp="#t70-cmn-1">Who is<lb />it that requires
+                        medical treatment</seg>?” The man answered: “It<lb />is my wife.” The doctor
+                        went into the house and said to his<lb />wife: “Bad luck on us; surely there
+                        must be some one who<lb />
+                        <seg xml:id="t70-en-2" corresp="#t70-cmn-2" ana="#SUB">admires you</seg>.”</p>
+                    <note type="editorial" xml:lang="en" target="#t70-en">The Mandarin version has
+                        already lost the repeated 看. “Admires you” keeps the remaining joke that the
+                        visitor wants the doctor’s wife as compensation.</note>
+                </div>
+            </div>
         </body>
     </text>
 
