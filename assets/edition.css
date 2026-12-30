@@ -130,3 +130,72 @@ h1 { font-size: 1.6rem; margin: 1rem 0 0.5rem; text-wrap: balance; }
 .matrix th { background: var(--wash); font-weight: 600; }
 .matrix small { font-weight: 400; color: var(--soft); }
 .matrix td.level1 { border-radius: 0; }
+
+/* ---------- additions: poems, page image, paths, readings ---------- */
+
+.menu a[aria-current] { font-weight: 600; }
+.lead { max-width: 60rem; color: var(--soft); }
+h2 { font-size: 1.15rem; margin: 2rem 0 0.5rem; }
+.version h2 { margin: 0; }
+
+/* A poem: every line on its own line. */
+.tei-lg { margin: 0 0 0.9rem; font-family: Georgia, "Times New Roman", serif; }
+.tei-l { display: block; padding-left: 1.2em; text-indent: -1.2em; }
+
+/* A small note printed inside the Chinese text (a pronunciation hint). */
+.version:lang(cmn) .tei-p .original-note,
+.version:lang(lzh) .tei-p .original-note { font-size: 0.72em; }
+
+/* Shown in a column that has no passage for the one being pointed at. */
+.absent {
+  margin: 0.5rem 0 0;
+  padding: 0.3rem 0.6rem;
+  border: 1.5px dashed #9aa3ad;
+  border-radius: 4px;
+  font-size: 0.8rem;
+  color: var(--soft);
+}
+
+/* The page image, opened on demand. */
+details.facsimile { margin-top: 0.8rem; font-size: 0.85rem; }
+details.facsimile summary { cursor: pointer; color: var(--link); }
+details.facsimile img { display: block; width: 100%; height: auto; margin-top: 0.5rem; border: 1px solid var(--line); }
+
+/* Previous and next tale. */
+.around { display: flex; justify-content: space-between; margin-top: 1.5rem; font-size: 0.95rem; }
+.around .next { margin-left: auto; }
+
+/* The reading paths on the first page. */
+.paths { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 1rem; margin-top: 1rem; }
+.path { border: 1px solid var(--line); border-radius: 6px; padding: 0.9rem 1.1rem; }
+.path h2 { margin: 0 0 0.3rem; font-size: 1.05rem; }
+.path p { margin: 0 0 0.5rem; color: var(--soft); font-size: 0.92rem; }
+.path ol, .plain { margin: 0; padding-left: 1.2rem; }
+.plain { list-style: none; padding: 0; }
+.plain li { margin: 0.2rem 0; }
+
+/* Two ways of reading the same characters. */
+.readings { margin: 1rem 0; padding: 0.8rem 1rem; background: var(--wash); border-radius: 6px; }
+.readings p { margin: 0 0 0.5rem; font-size: 0.9rem; }
+.reading {
+  margin: 0 0.5rem 0.4rem 0;
+  padding: 0.4rem 0.8rem;
+  border: 1px solid #9aa3ad;
+  border-radius: 4px;
+  background: var(--paper);
+  font: inherit;
+  font-size: 0.9rem;
+  cursor: pointer;
+  text-align: left;
+}
+.reading span { display: block; font-family: "Songti TC", "Noto Serif CJK TC", serif; font-size: 1.15rem; }
+.reading[aria-pressed="true"] { background: var(--mark); border-color: #b08900; }
+.reading:focus-visible, .passage:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; }
+
+/* Tables of numbers and the long index. */
+.matrix.numbers td { text-align: right; font-variant-numeric: tabular-nums; }
+.matrix.numbers .code { font-size: 0.8rem; vertical-align: baseline; margin: 0; }
+.matrix.collection { font-size: 0.88rem; width: 100%; }
+.matrix.collection tr.edited td { background: #f3f0ff; }
+.matrix a { text-decoration: none; }
+.matrix a:hover { text-decoration: underline; }

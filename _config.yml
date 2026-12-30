@@ -5,6 +5,18 @@ theme: just-the-docs
 url: https://julie-yuehong.github.io
 baseurl: /chinese-merry-tales
 
+# The pages written by scripts/build_edition.py, linked from the side menu
+nav_external_links:
+  - title: Explore the Tales
+    url: https://julie-yuehong.github.io/chinese-merry-tales/edition/index.html
+    hide_icon: true
+  - title: Compare the Tales
+    url: https://julie-yuehong.github.io/chinese-merry-tales/edition/compare.html
+    hide_icon: true
+  - title: Collection Overview
+    url: https://julie-yuehong.github.io/chinese-merry-tales/edition/collection.html
+    hide_icon: true
+
 exclude:
   - scripts/
   - tests/
