@@ -1,5 +1,5 @@
-title: Chinese Merry Tales in three versions
-description: A digital edition of selected tales from Y. T. Woo, Chinese Merry Tales (1909), with their classical and colloquial Chinese versions.
+title: Where Did the Joke Go?
+description: Tracing the loss and preservation of humour in Chinese Merry Tales (1909). A digital edition of seven tales in literary Chinese, Mandarin and English.
 theme: just-the-docs
 
 url: https://julie-yuehong.github.io
@@ -24,6 +24,7 @@ exclude:
   - requirements.txt
   - environment.yml
   - AI_LOG.md
+  - CITATION.cff
   - README.md
   - LICENSE
   - LICENSE-DATA.md

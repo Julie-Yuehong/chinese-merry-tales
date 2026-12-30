@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this edition, please cite it as below."
+type: dataset
+title: "Where Did the Joke Go? Tracing the Loss and Preservation of Humour in Chinese Merry Tales (1909)"
+authors:
+  - family-names: Zhang
+    given-names: Yuehong
+    affiliation: "University of Antwerp"
+date-released: 2027-01-17
+version: "1.0.0"
+url: "https://julie-yuehong.github.io/chinese-merry-tales/"
+repository-code: "https://github.com/Julie-Yuehong/chinese-merry-tales"
+license:
+  - MIT
+  - CC-BY-4.0
+keywords:
+  - digital scholarly edition
+  - TEI
+  - translation
+  - humour
+  - Chinese jokes

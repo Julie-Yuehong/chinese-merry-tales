@@ -13,7 +13,7 @@ Antwerp, 2026–2027).
 
 TODO: one paragraph on the edition and its argument. Editor: Yuehong Zhang.
 
-- Edition (website): TODO link
+- Edition (website): <https://julie-yuehong.github.io/chinese-merry-tales/>
 - Reflection (PDF): TODO link
 
 ## 2. What is in this repository
@@ -28,6 +28,7 @@ TODO: one paragraph on the edition and its argument. Editor: Yuehong Zhang.
 | `edition/` | The reading pages, written by `scripts/build_edition.py`; never edited by hand |
 | `index.md`, `_config.yml`, `Gemfile` | The website (Jekyll, Just the Docs theme) |
 | `requirements.txt`, `environment.yml` | The Python environment |
+| `tests/` | Tests for the scripts and checks of the TEI file (`python -m pytest`) |
 | `AI_LOG.md` | Running log of AI use |
 | `LICENSE`, `LICENSE-DATA.md` | Licences |
 
@@ -45,7 +46,30 @@ conda activate merry-tales
 python scripts/fetch_pages.py
 ```
 
-TODO: add the build and test commands once they exist.
+The page images and the OCR text are already in the repository; the two
+`fetch_` scripts only need to be run to download them again.
+
+```bash
+python scripts/build_edition.py
+```
+
+builds the reading pages in `edition/` from the TEI file.
+
+```bash
+python scripts/error_rates.py
+```
+
+measures the OCR against the corrected transcription.
+
+```bash
+python -m pytest
+```
+
+runs the tests.
+
+Reproducibility check: on a fresh clone, run `python scripts/build_edition.py`
+and `python scripts/error_rates.py`; `git status` must then report nothing to
+commit. (Checked on 2026-12-30.)
 
 ## 4. Where the data comes from
 
@@ -57,4 +81,4 @@ Code: MIT (`LICENSE`). Texts and data: CC BY 4.0 (`LICENSE-DATA.md`).
 
 ## 6. How to cite
 
-TODO: add the Zenodo DOI and `CITATION.cff`.
+See `CITATION.cff`. TODO: add the Zenodo DOI.
